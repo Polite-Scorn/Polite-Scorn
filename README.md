@@ -7,4 +7,4 @@
 <img src=".Luna.webp" width="290" />
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Caveat&style=italic&size=24&duration=7700&repeat=false&color=C9BA77&center=true&vCenter=true&width=420&height=40&lines=Charming+chaos%2C+terrible+manners."/>
+<img src="https://readme-typing-svg.demolab.com?font=Caveat&style=italic&size=24&duration=8100&repeat=false&color=C9BA77&center=true&vCenter=true&width=420&height=40&lines=Charming+chaos%2C+terrible+manners."/>
